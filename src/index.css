@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-carbon: #09090b;
+  --color-carbon-elevated: #111114;
+  --color-titanium-border: rgba(255, 255, 255, 0.09);
+  --color-amber-gold: #f59e0b;
+  --color-silver-accent: #d4d4d8;
+}
+
+@layer base {
+  html {
+    background-color: #09090b;
+    color: #fafafa;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #09090b;
+    color: #fafafa;
+    overflow-x: clip;
+    letter-spacing: 0.005em;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Brushed titanium glass card surface */
+.titanium-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(30, 30, 36, 0.86) 0%,
+    rgba(16, 16, 20, 0.94) 52%,
+    rgba(24, 24, 30, 0.84) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+.titanium-glass-subtle {
+  background: linear-gradient(
+    180deg,
+    rgba(24, 24, 29, 0.78) 0%,
+    rgba(13, 13, 16, 0.9) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Hairline metallic sheen line */
+.titanium-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 212, 216, 0.16) 20%,
+    rgba(212, 212, 216, 0.24) 50%,
+    rgba(212, 212, 216, 0.16) 80%,
+    transparent 100%
+  );
+}
+
+/* Lenis smooth scroll compatibility */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

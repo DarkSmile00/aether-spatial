@@ -1,0 +1,6 @@
+{
+  "name": "Aether Spatial",
+  "description": "Sound Sculpted in Three Dimensions — Precision spatial audio hardware launch showcase featuring interactive 3D soundwave physics, beryllium acoustics, and CNC titanium craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
